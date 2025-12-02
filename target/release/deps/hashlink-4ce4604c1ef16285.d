@@ -1,0 +1,10 @@
+/Users/dmitriiburylin/RUST_3/chat_app/target/release/deps/hashlink-4ce4604c1ef16285.d: /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lib.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_map.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_set.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lru_cache.rs
+
+/Users/dmitriiburylin/RUST_3/chat_app/target/release/deps/libhashlink-4ce4604c1ef16285.rlib: /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lib.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_map.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_set.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lru_cache.rs
+
+/Users/dmitriiburylin/RUST_3/chat_app/target/release/deps/libhashlink-4ce4604c1ef16285.rmeta: /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lib.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_map.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_set.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lru_cache.rs
+
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lib.rs:
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_map.rs:
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/linked_hash_set.rs:
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hashlink-0.8.4/src/lru_cache.rs:

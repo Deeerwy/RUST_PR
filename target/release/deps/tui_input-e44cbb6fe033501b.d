@@ -1,0 +1,10 @@
+/Users/dmitriiburylin/RUST_3/chat_app/target/release/deps/tui_input-e44cbb6fe033501b.d: /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/lib.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/input.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/mod.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/crossterm.rs
+
+/Users/dmitriiburylin/RUST_3/chat_app/target/release/deps/libtui_input-e44cbb6fe033501b.rlib: /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/lib.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/input.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/mod.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/crossterm.rs
+
+/Users/dmitriiburylin/RUST_3/chat_app/target/release/deps/libtui_input-e44cbb6fe033501b.rmeta: /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/lib.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/input.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/mod.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/crossterm.rs
+
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/lib.rs:
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/input.rs:
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/mod.rs:
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.14.0/src/backend/crossterm.rs:

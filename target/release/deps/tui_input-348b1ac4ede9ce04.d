@@ -1,0 +1,10 @@
+/Users/dmitriiburylin/RUST_3/chat_app/target/release/deps/tui_input-348b1ac4ede9ce04.d: /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/lib.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/input.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/backend/mod.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/backend/crossterm.rs
+
+/Users/dmitriiburylin/RUST_3/chat_app/target/release/deps/libtui_input-348b1ac4ede9ce04.rlib: /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/lib.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/input.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/backend/mod.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/backend/crossterm.rs
+
+/Users/dmitriiburylin/RUST_3/chat_app/target/release/deps/libtui_input-348b1ac4ede9ce04.rmeta: /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/lib.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/input.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/backend/mod.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/backend/crossterm.rs
+
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/lib.rs:
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/input.rs:
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/backend/mod.rs:
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tui-input-0.8.0/src/backend/crossterm.rs:

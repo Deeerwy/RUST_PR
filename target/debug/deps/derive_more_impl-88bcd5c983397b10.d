@@ -1,0 +1,9 @@
+/Users/dmitriiburylin/RUST_3/chat_app/target/debug/deps/derive_more_impl-88bcd5c983397b10.d: /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/derive_more-impl-2.1.0/src/lib.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/derive_more-impl-2.1.0/src/utils.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/derive_more-impl-2.1.0/src/is_variant.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/derive_more-impl-2.1.0/src/../README.md /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/derive_more-impl-2.1.0/src/../doc/is_variant.md
+
+/Users/dmitriiburylin/RUST_3/chat_app/target/debug/deps/libderive_more_impl-88bcd5c983397b10.dylib: /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/derive_more-impl-2.1.0/src/lib.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/derive_more-impl-2.1.0/src/utils.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/derive_more-impl-2.1.0/src/is_variant.rs /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/derive_more-impl-2.1.0/src/../README.md /Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/derive_more-impl-2.1.0/src/../doc/is_variant.md
+
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/derive_more-impl-2.1.0/src/lib.rs:
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/derive_more-impl-2.1.0/src/utils.rs:
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/derive_more-impl-2.1.0/src/is_variant.rs:
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/derive_more-impl-2.1.0/src/../README.md:
+/Users/dmitriiburylin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/derive_more-impl-2.1.0/src/../doc/is_variant.md:
