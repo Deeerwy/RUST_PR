@@ -1,0 +1,8 @@
+{
+  "collection_interval_seconds": 5,
+  "log_file_path": "monitor_log.txt",
+  "thresholds": {
+    "cpu_percent": 80.0,
+    "memory_percent": 90.0
+  }
+}
