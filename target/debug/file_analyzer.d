@@ -1,0 +1,1 @@
+/Users/dmitriiburylin/file_analyzer/target/debug/file_analyzer: /Users/dmitriiburylin/file_analyzer/src/analyzer.rs /Users/dmitriiburylin/file_analyzer/src/main.rs /Users/dmitriiburylin/file_analyzer/src/thread_pool.rs

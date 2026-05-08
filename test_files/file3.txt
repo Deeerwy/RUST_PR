@@ -1,0 +1,2 @@
+Async await in Rust uses the Tokio runtime for asynchronous IO operations.
+This allows handling many tasks concurrently without blocking threads.

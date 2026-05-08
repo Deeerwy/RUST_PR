@@ -1,0 +1,2 @@
+Multithreading in Rust is safe and efficient thanks to the ownership model.
+Mutexes and channels help synchronize access to shared data.
