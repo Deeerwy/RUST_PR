@@ -1,0 +1,25 @@
+[package]
+name = "text_analyzer"
+version = "0.1.0"
+edition = "2021"
+
+# Явно указываем lib и bin
+[lib]
+name = "text_analyzer"
+path = "src/lib.rs"
+
+[[bin]]
+name = "text_analyzer"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+chrono = "0.4"
+uuid = { version = "1", features = ["v4"] }
+log = "0.4"
+env_logger = "0.11"
+anyhow = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
+tempfile = "3"

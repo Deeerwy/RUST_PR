@@ -1,0 +1,1 @@
+/Users/dmitriiburylin/text_analyzer/target/release/text_analyzer: /Users/dmitriiburylin/text_analyzer/src/analyzer.rs /Users/dmitriiburylin/text_analyzer/src/client.rs /Users/dmitriiburylin/text_analyzer/src/main.rs /Users/dmitriiburylin/text_analyzer/src/server.rs
