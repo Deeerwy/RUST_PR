@@ -1,0 +1,4 @@
+Hello world, this is a test file.
+Hello again! We are testing our Rust application.
+The word hello appears multiple times here.
+Rust is a great language. Hello, Rust!
